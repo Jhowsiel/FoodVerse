@@ -41,5 +41,5 @@ mvn exec:java
 cd Web/projeto
 pip install -r ../requirements.txt
 python manage.py runserver
-```
+````
 
